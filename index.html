@@ -1,0 +1,716 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amisah | Web Developer &amp; Front-End Developer</title>
+<meta name="description" content="Professional portfolio of Amisah, a Web Developer and Front-End Developer creating modern, responsive, user-friendly digital experiences.">
+<meta name="keywords" content="Amisah, Web Developer, Front-End Developer, AMI Web Studio, Portfolio">
+<link rel="canonical" href="https://example.com/">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Amisah | Web Developer & Front-End Developer">
+<meta property="og:description" content="Modern, responsive, user-friendly digital experiences by Amisah — AMI Web Studio.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/profile.png">
+
+<link rel="icon" type="image/png" href="assets/favicon.png">
+
+<!-- Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ BACKGROUND DECORATION ============ -->
+<div class="bg-decor" aria-hidden="true">
+  <div class="blob blob-1"></div>
+  <div class="blob blob-2"></div>
+  <div class="blob blob-3"></div>
+  <div class="grid-overlay"></div>
+</div>
+
+<!-- ============ SKIP LINK ============ -->
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="navbar-inner container">
+    <a href="#home" class="brand" data-i18n="nav.brand">AMI <span>WEB STUDIO</span></a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#home" class="nav-link active" data-i18n="nav.home">Home</a>
+      <a href="#about" class="nav-link" data-i18n="nav.about">About</a>
+      <a href="#skills" class="nav-link" data-i18n="nav.skills">Skills</a>
+      <a href="#projects" class="nav-link" data-i18n="nav.projects">Projects</a>
+      <a href="#experience" class="nav-link" data-i18n="nav.experience">Experience</a>
+      <a href="#education" class="nav-link" data-i18n="nav.education">Education</a>
+      <a href="#services" class="nav-link" data-i18n="nav.services">Services</a>
+      <a href="#journey" class="nav-link" data-i18n="nav.journey">Journey</a>
+      <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="navbar-actions">
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+        <span class="lang-option" data-lang="en">EN</span>
+        <span class="lang-sep">|</span>
+        <span class="lang-option" data-lang="id">ID</span>
+      </button>
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">🌙</button>
+      <a href="#contact" class="btn btn-cta" data-i18n="nav.cta">Let's Talk</a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ============ MOBILE MENU ============ -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#home" class="mobile-link" data-i18n="nav.home">Home</a>
+  <a href="#about" class="mobile-link" data-i18n="nav.about">About</a>
+  <a href="#skills" class="mobile-link" data-i18n="nav.skills">Skills</a>
+  <a href="#projects" class="mobile-link" data-i18n="nav.projects">Projects</a>
+  <a href="#experience" class="mobile-link" data-i18n="nav.experience">Experience</a>
+  <a href="#education" class="mobile-link" data-i18n="nav.education">Education</a>
+  <a href="#services" class="mobile-link" data-i18n="nav.services">Services</a>
+  <a href="#journey" class="mobile-link" data-i18n="nav.journey">Journey</a>
+  <a href="#contact" class="mobile-link" data-i18n="nav.contact">Contact</a>
+</div>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="home">
+    <div class="container hero-inner">
+      <div class="hero-text reveal">
+        <span class="badge badge-floating" data-i18n="hero.badge">Available for Opportunities 🌍</span>
+        <h1 class="hero-title">
+          <span data-i18n="hero.greeting">Hello, I'm Amisah 👋</span>
+        </h1>
+        <p class="hero-subtitle" data-i18n="hero.role">Web Developer &amp; Front-End Developer</p>
+        <p class="hero-typing"><span id="typingText"></span><span class="cursor-blink">|</span></p>
+        <p class="hero-desc" data-i18n="hero.desc1">I build modern, responsive, user-friendly websites that combine clean design, meaningful content, and practical functionality.</p>
+        <p class="hero-desc" data-i18n="hero.desc2">My journey into technology started with curiosity, persistence, and a willingness to learn. Today, I continue building real-world web projects while developing my skills for a professional international career.</p>
+
+        <div class="hero-ctas">
+          <a href="#projects" class="btn btn-primary" data-i18n="hero.cta1">View My Projects</a>
+          <a href="assets/Amisah-CV.pdf" class="btn btn-secondary" download data-i18n="hero.cta2">Download CV</a>
+          <a href="#contact" class="btn btn-ghost" data-i18n="hero.cta3">Let's Work Together</a>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal">
+        <div class="hero-photo-wrap">
+          <div class="gradient-ring"></div>
+          <img src="assets/profile.png" alt="Portrait of Amisah, Web Developer" class="hero-photo" onerror="this.style.display='none'; this.parentElement.classList.add('no-photo')">
+          <div class="photo-fallback" aria-hidden="true">AMI</div>
+          <span class="float-card fc-1">HTML5</span>
+          <span class="float-card fc-2">CSS3</span>
+          <span class="float-card fc-3">JavaScript</span>
+          <span class="float-card fc-4" data-i18n="hero.responsive">Responsive Design</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ QUICK STATS ============ -->
+  <section class="stats-section">
+    <div class="container stats-grid">
+      <div class="stat-card reveal">
+        <span class="stat-number" data-count="10">0</span><span class="stat-plus">+</span>
+        <p data-i18n="stats.projects">Web Projects</p>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-static">HTML5</span>
+        <p data-i18n="stats.core">Core Technology</p>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-static">CSS3</span>
+        <p data-i18n="stats.responsive">Responsive Design</p>
+      </div>
+      <div class="stat-card reveal">
+        <span class="stat-static">JS</span>
+        <p data-i18n="stats.interactive">Interactive Web</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about">
+    <div class="container">
+      <p class="eyebrow" data-i18n="about.eyebrow">WHO I AM</p>
+      <h2 class="section-title" data-i18n="about.title">About Me</h2>
+
+      <div class="about-grid">
+        <div class="about-text reveal">
+          <p data-i18n="about.p1">I am a motivated Web Developer with an academic background in Law and Educational Administration and a growing professional focus on web development.</p>
+          <p data-i18n="about.p2">Although I did not come from a traditional IT background, I chose to step into technology through self-learning, structured training, and continuous hands-on practice.</p>
+          <p data-i18n="about.p3">I enjoy building websites that are visually engaging, responsive, accessible, and practical for users.</p>
+          <p data-i18n="about.p4">My goal is to continue developing my technical capabilities and contribute to a professional international team where I can learn, collaborate, solve problems, and create meaningful digital solutions.</p>
+        </div>
+
+        <div class="value-cards">
+          <div class="value-card reveal">
+            <div class="value-icon">📘</div>
+            <h3 data-i18n="value.learner.title">Continuous Learner</h3>
+            <p data-i18n="value.learner.desc">Always willing to learn new technologies and improve through practice.</p>
+          </div>
+          <div class="value-card reveal">
+            <div class="value-icon">🔍</div>
+            <h3 data-i18n="value.detail.title">Detail Oriented</h3>
+            <p data-i18n="value.detail.desc">Careful with structure, content, visual details, and user experience.</p>
+          </div>
+          <div class="value-card reveal">
+            <div class="value-icon">🎯</div>
+            <h3 data-i18n="value.purpose.title">Purpose Driven</h3>
+            <p data-i18n="value.purpose.desc">Interested in creating technology that is useful, meaningful, and accessible.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ MY JOURNEY (TIMELINE) ============ -->
+  <section class="section section-alt" id="journey">
+    <div class="container">
+      <p class="eyebrow" data-i18n="journey.eyebrow">TIMELINE</p>
+      <h2 class="section-title" data-i18n="journey.title">My Journey</h2>
+
+      <div class="timeline">
+        <div class="timeline-track"></div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2008</span>
+            <h3 data-i18n="journey.t1.title">Bachelor of Laws</h3>
+            <p data-i18n="journey.t1.desc">Completed undergraduate education in Law.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year">2017</span>
+            <h3 data-i18n="journey.t2.title">Master of Education</h3>
+            <p data-i18n="journey.t2.desc">Completed Master's degree in Educational Administration at International Islamic University Malaysia.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year" data-i18n="journey.t3.year">Self-Learning</span>
+            <h3 data-i18n="journey.t3.title">Discovering Web Development</h3>
+            <p data-i18n="journey.t3.desc">Started learning web development independently through online resources and practical experimentation.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year" data-i18n="journey.t4.year">Perempuan Inovasi</span>
+            <h3 data-i18n="journey.t4.title">Structured Learning &amp; Mentorship</h3>
+            <p data-i18n="journey.t4.desc">Strengthened practical web development knowledge through structured learning, mentoring, and project-based practice.</p>
+          </div>
+        </div>
+
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <span class="timeline-year" data-i18n="journey.t5.year">Today</span>
+            <h3 data-i18n="journey.t5.title">Building &amp; Growing</h3>
+            <p data-i18n="journey.t5.desc">Developing real-world projects, improving technical skills, and preparing for international career opportunities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TECHNICAL SKILLS ============ -->
+  <section class="section" id="skills">
+    <div class="container">
+      <p class="eyebrow" data-i18n="skills.eyebrow">CAPABILITIES</p>
+      <h2 class="section-title" data-i18n="skills.title">My Technical Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-badge-card reveal">
+          <span class="skill-name">HTML5</span>
+          <span class="skill-tag tag-core" data-i18n="skills.core">Core</span>
+        </div>
+        <div class="skill-badge-card reveal">
+          <span class="skill-name">CSS3</span>
+          <span class="skill-tag tag-core" data-i18n="skills.core">Core</span>
+        </div>
+        <div class="skill-badge-card reveal">
+          <span class="skill-name">JavaScript</span>
+          <span class="skill-tag tag-dev" data-i18n="skills.developing">Developing</span>
+        </div>
+        <div class="skill-badge-card reveal">
+          <span class="skill-name">Python</span>
+          <span class="skill-tag tag-learn" data-i18n="skills.learning">Learning</span>
+        </div>
+      </div>
+
+      <div class="skills-categories">
+        <div class="skill-category reveal">
+          <h3 data-i18n="skills.cat1.title">Front-End Development</h3>
+          <ul>
+            <li>HTML5</li><li>CSS3</li><li>JavaScript</li>
+          </ul>
+        </div>
+        <div class="skill-category reveal">
+          <h3 data-i18n="skills.cat2.title">Responsive Design</h3>
+          <ul>
+            <li>Flexbox</li><li>CSS Grid</li><li>Media Queries</li><li>Viewport</li>
+            <li><span data-i18n="skills.cat2.item5">Responsive Layout</span></li>
+          </ul>
+        </div>
+        <div class="skill-category reveal">
+          <h3 data-i18n="skills.cat3.title">JavaScript</h3>
+          <ul>
+            <li><span data-i18n="skills.cat3.item1">DOM Manipulation</span></li>
+            <li><span data-i18n="skills.cat3.item2">Events</span></li>
+            <li><span data-i18n="skills.cat3.item3">Interactive UI</span></li>
+            <li>LocalStorage</li>
+            <li><span data-i18n="skills.cat3.item5">Form Validation</span></li>
+          </ul>
+        </div>
+        <div class="skill-category reveal">
+          <h3 data-i18n="skills.cat4.title">Programming</h3>
+          <ul><li>Python</li></ul>
+        </div>
+        <div class="skill-category reveal">
+          <h3 data-i18n="skills.cat5.title">Tools</h3>
+          <ul><li>Git</li><li>GitHub</li><li>VS Code</li><li data-i18n="skills.cat5.item4">Browser DevTools</li></ul>
+        </div>
+        <div class="skill-category reveal">
+          <h3 data-i18n="skills.cat6.title">Development Practices</h3>
+          <ul>
+            <li><span data-i18n="skills.cat6.item1">Semantic HTML</span></li>
+            <li><span data-i18n="skills.cat6.item2">Responsive Design</span></li>
+            <li><span data-i18n="skills.cat6.item3">Reusable CSS</span></li>
+            <li><span data-i18n="skills.cat6.item4">Clean Code</span></li>
+            <li><span data-i18n="skills.cat6.item5">UI/UX Awareness</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED PROJECTS ============ -->
+  <section class="section section-alt" id="projects">
+    <div class="container">
+      <p class="eyebrow" data-i18n="projects.eyebrow">PORTFOLIO</p>
+      <h2 class="section-title" data-i18n="projects.title">Featured Projects</h2>
+      <p class="section-subtitle" data-i18n="projects.subtitle">A selection of websites and digital projects I have designed and developed while continuing my journey in web development.</p>
+
+      <div class="project-filters" id="projectFilters">
+        <button class="filter-btn active" data-filter="all" data-i18n="filter.all">All</button>
+        <button class="filter-btn" data-filter="websites" data-i18n="filter.websites">Websites</button>
+        <button class="filter-btn" data-filter="educational" data-i18n="filter.educational">Educational</button>
+        <button class="filter-btn" data-filter="business" data-i18n="filter.business">Business</button>
+        <button class="filter-btn" data-filter="restaurant" data-i18n="filter.restaurant">Restaurant</button>
+        <button class="filter-btn" data-filter="webapp" data-i18n="filter.webapp">Web App</button>
+        <button class="filter-btn" data-filter="personal" data-i18n="filter.personal">Personal</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid"><!-- injected by script.js --></div>
+    </div>
+  </section>
+
+  <!-- ============ PROFESSIONAL EXPERIENCE ============ -->
+  <section class="section" id="experience">
+    <div class="container">
+      <p class="eyebrow" data-i18n="experience.eyebrow">CAREER PATH</p>
+      <h2 class="section-title" data-i18n="experience.title">Professional Experience</h2>
+
+      <div class="experience-list">
+        <div class="experience-card reveal">
+          <div class="exp-head">
+            <h3 data-i18n="experience.e1.title">Content Reviewer</h3>
+            <span class="exp-duration" data-i18n="experience.e1.duration">3+ Years</span>
+          </div>
+          <ul class="exp-tasks">
+            <li data-i18n="experience.e1.t1">Reviewed user-generated content</li>
+            <li data-i18n="experience.e1.t2">Evaluated digital listings</li>
+            <li data-i18n="experience.e1.t3">Identified potentially counterfeit listings</li>
+            <li data-i18n="experience.e1.t4">Followed quality guidelines</li>
+            <li data-i18n="experience.e1.t5">Maintained accuracy and consistency</li>
+          </ul>
+          <div class="exp-skills">
+            <span data-i18n="experience.e1.s1">Attention to Detail</span>
+            <span data-i18n="experience.e1.s2">Quality Control</span>
+            <span data-i18n="experience.e1.s3">Analytical Thinking</span>
+            <span data-i18n="experience.e1.s4">Digital Content Review</span>
+          </div>
+        </div>
+
+        <div class="experience-card reveal">
+          <div class="exp-head">
+            <h3 data-i18n="experience.e2.title">Customer Service</h3>
+          </div>
+          <ul class="exp-tasks">
+            <li data-i18n="experience.e2.t1">Customer assistance</li>
+            <li data-i18n="experience.e2.t2">Digital transactions</li>
+            <li data-i18n="experience.e2.t3">Problem solving</li>
+            <li data-i18n="experience.e2.t4">Customer communication</li>
+            <li data-i18n="experience.e2.t5">Handling customer requests</li>
+            <li data-i18n="experience.e2.t6">Administrative accuracy</li>
+          </ul>
+          <div class="exp-skills">
+            <span data-i18n="experience.e2.s1">Communication</span>
+            <span data-i18n="experience.e2.s2">Customer Focus</span>
+            <span data-i18n="experience.e2.s3">Problem Solving</span>
+            <span data-i18n="experience.e2.s4">Responsibility</span>
+          </div>
+        </div>
+
+        <div class="experience-card reveal">
+          <div class="exp-head">
+            <h3 data-i18n="experience.e3.title">Founder &amp; Advisory Board</h3>
+            <span class="exp-duration">Yayasan Miftahul Ilmi Al Fikri</span>
+          </div>
+          <ul class="exp-tasks">
+            <li data-i18n="experience.e3.t1">Community education</li>
+            <li data-i18n="experience.e3.t2">Children's education</li>
+            <li data-i18n="experience.e3.t3">Social initiatives</li>
+            <li data-i18n="experience.e3.t4">Community support</li>
+            <li data-i18n="experience.e3.t5">Program coordination</li>
+          </ul>
+          <div class="exp-skills">
+            <span data-i18n="experience.e3.s1">Leadership</span>
+            <span data-i18n="experience.e3.s2">Responsibility</span>
+            <span data-i18n="experience.e3.s3">Planning</span>
+            <span data-i18n="experience.e3.s4">Community Engagement</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- TRANSFERABLE SKILLS -->
+      <h3 class="subsection-title" data-i18n="transfer.title">Skills Beyond Coding</h3>
+      <div class="transfer-grid">
+        <div class="transfer-card reveal"><span>🧩</span><p data-i18n="transfer.s1">Problem Solving</p></div>
+        <div class="transfer-card reveal"><span>💬</span><p data-i18n="transfer.s2">Communication</p></div>
+        <div class="transfer-card reveal"><span>🔎</span><p data-i18n="transfer.s3">Attention to Detail</p></div>
+        <div class="transfer-card reveal"><span>🔄</span><p data-i18n="transfer.s4">Adaptability</p></div>
+        <div class="transfer-card reveal"><span>📚</span><p data-i18n="transfer.s5">Continuous Learning</p></div>
+        <div class="transfer-card reveal"><span>⏱️</span><p data-i18n="transfer.s6">Time Management</p></div>
+        <div class="transfer-card reveal"><span>✅</span><p data-i18n="transfer.s7">Responsibility</p></div>
+        <div class="transfer-card reveal"><span>🤝</span><p data-i18n="transfer.s8">Team Collaboration</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ EDUCATION ============ -->
+  <section class="section section-alt" id="education">
+    <div class="container">
+      <p class="eyebrow" data-i18n="education.eyebrow">ACADEMIC BACKGROUND</p>
+      <h2 class="section-title" data-i18n="education.title">Education</h2>
+
+      <div class="education-list">
+        <div class="education-card reveal">
+          <div class="edu-year">2008</div>
+          <div>
+            <h3 data-i18n="education.e1.title">Bachelor of Laws</h3>
+            <p data-i18n="education.e1.sub">S1 Hukum</p>
+          </div>
+        </div>
+        <div class="education-card reveal">
+          <div class="edu-year">2017</div>
+          <div>
+            <h3 data-i18n="education.e2.title">Master of Education</h3>
+            <p data-i18n="education.e2.sub">Educational Administration — International Islamic University Malaysia</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- LEARNING & DEVELOPMENT -->
+      <h3 class="subsection-title" data-i18n="learning.title">Learning &amp; Development</h3>
+      <div class="learning-grid">
+        <div class="learning-card reveal">
+          <span class="learning-icon">💻</span>
+          <p data-i18n="learning.item1">Web development training</p>
+        </div>
+        <div class="learning-card reveal">
+          <span class="learning-icon">🏅</span>
+          <p data-i18n="learning.item2">Coding programs &amp; certificates</p>
+        </div>
+        <div class="learning-card reveal">
+          <span class="learning-icon">🛠️</span>
+          <p data-i18n="learning.item3">Workshops</p>
+        </div>
+        <div class="learning-card reveal">
+          <span class="learning-icon">🌐</span>
+          <p data-i18n="learning.item4">Online learning</p>
+        </div>
+        <div class="learning-card reveal">
+          <span class="learning-icon">📈</span>
+          <p data-i18n="learning.item5">Professional development</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section" id="services">
+    <div class="container">
+      <p class="eyebrow" data-i18n="services.eyebrow">WHAT I OFFER</p>
+      <h2 class="section-title" data-i18n="services.title">What I Can Build</h2>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <span class="service-num">01</span>
+          <h3 data-i18n="services.s1.title">Business Websites</h3>
+          <p data-i18n="services.s1.desc">Modern websites for businesses and organizations.</p>
+        </div>
+        <div class="service-card reveal">
+          <span class="service-num">02</span>
+          <h3 data-i18n="services.s2.title">Portfolio Websites</h3>
+          <p data-i18n="services.s2.desc">Professional portfolios for individuals and professionals.</p>
+        </div>
+        <div class="service-card reveal">
+          <span class="service-num">03</span>
+          <h3 data-i18n="services.s3.title">Educational Websites</h3>
+          <p data-i18n="services.s3.desc">Interactive websites for educational programs.</p>
+        </div>
+        <div class="service-card reveal">
+          <span class="service-num">04</span>
+          <h3 data-i18n="services.s4.title">Restaurant Websites</h3>
+          <p data-i18n="services.s4.desc">Modern websites for restaurants, cafés, and food businesses.</p>
+        </div>
+        <div class="service-card reveal">
+          <span class="service-num">05</span>
+          <h3 data-i18n="services.s5.title">Landing Pages</h3>
+          <p data-i18n="services.s5.desc">Clean and conversion-focused landing pages.</p>
+        </div>
+        <div class="service-card reveal">
+          <span class="service-num">06</span>
+          <h3 data-i18n="services.s6.title">Responsive Web Design</h3>
+          <p data-i18n="services.s6.desc">Websites optimized for desktop, tablet, and mobile.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WHY WORK WITH ME ============ -->
+  <section class="section section-alt" id="why">
+    <div class="container">
+      <p class="eyebrow" data-i18n="why.eyebrow">STRENGTHS</p>
+      <h2 class="section-title" data-i18n="why.title">Why Work With Me?</h2>
+
+      <div class="why-grid">
+        <div class="why-card reveal">
+          <span class="why-num">01</span>
+          <h3 data-i18n="why.w1.title">I Keep Learning</h3>
+          <p data-i18n="why.w1.desc">Technology changes quickly, and I am committed to continuous learning.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-num">02</span>
+          <h3 data-i18n="why.w2.title">I Pay Attention to Details</h3>
+          <p data-i18n="why.w2.desc">My previous experience trained me to work carefully and consistently.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-num">03</span>
+          <h3 data-i18n="why.w3.title">I Care About Users</h3>
+          <p data-i18n="why.w3.desc">I aim to create websites that are useful, intuitive, and enjoyable to use.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-num">04</span>
+          <h3 data-i18n="why.w4.title">I Am Adaptable</h3>
+          <p data-i18n="why.w4.desc">I am willing to learn new tools, technologies, and workflows.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-num">05</span>
+          <h3 data-i18n="why.w5.title">I Bring a Different Perspective</h3>
+          <p data-i18n="why.w5.desc">My academic and professional background gives me perspectives beyond traditional coding.</p>
+        </div>
+        <div class="why-card reveal">
+          <span class="why-num">06</span>
+          <h3 data-i18n="why.w6.title">I Am Ready to Grow</h3>
+          <p data-i18n="why.w6.desc">I am looking for an environment where I can contribute, learn, and grow with the team.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CAREER VISION ============ -->
+  <section class="career-vision">
+    <div class="container">
+      <h2 class="career-title" data-i18n="career.title">From Learning to Global Opportunities 🌍</h2>
+      <p class="career-text" data-i18n="career.p1">My goal is to grow into a reliable professional Web Developer and contribute to a reputable international company.</p>
+      <p class="career-text" data-i18n="career.p2">I want to work in an environment where I can collaborate with talented people, solve real-world problems, learn modern technologies, and contribute to meaningful digital products.</p>
+      <p class="career-text" data-i18n="career.p3">I am open to international opportunities, remote work, and relocation opportunities.</p>
+
+      <div class="career-path" aria-hidden="true">
+        <span>INDONESIA 🇮🇩</span>
+        <span class="arrow">↓</span>
+        <span data-i18n="career.path.learning">LEARNING</span>
+        <span class="arrow">↓</span>
+        <span data-i18n="career.path.building">BUILDING</span>
+        <span class="arrow">↓</span>
+        <span data-i18n="career.path.growing">GROWING</span>
+        <span class="arrow">↓</span>
+        <span>GLOBAL 🌍</span>
+      </div>
+
+      <!-- CAREER TARGET -->
+      <div class="career-target-card">
+        <p class="target-label" data-i18n="career.openTo">Open to:</p>
+        <div class="target-tags">
+          <span>🌍 <span data-i18n="career.t1">International Opportunities</span></span>
+          <span>💻 <span data-i18n="career.t2">Web Developer Roles</span></span>
+          <span>🎨 <span data-i18n="career.t3">Front-End Development</span></span>
+          <span>🏢 <span data-i18n="career.t4">Technology Companies</span></span>
+          <span>🌐 <span data-i18n="career.t5">Remote Opportunities</span></span>
+          <span>✈️ <span data-i18n="career.t6">Relocation Opportunities</span></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORKING PRINCIPLES ============ -->
+  <section class="section" id="principles">
+    <div class="container">
+      <p class="eyebrow" data-i18n="principles.eyebrow">HOW I WORK</p>
+      <h2 class="section-title" data-i18n="principles.title">My Working Principles</h2>
+      <div class="principles-grid">
+        <div class="principle-item reveal">✓ <span data-i18n="principles.p1">Learn continuously</span></div>
+        <div class="principle-item reveal">✓ <span data-i18n="principles.p2">Communicate clearly</span></div>
+        <div class="principle-item reveal">✓ <span data-i18n="principles.p3">Respect deadlines</span></div>
+        <div class="principle-item reveal">✓ <span data-i18n="principles.p4">Pay attention to details</span></div>
+        <div class="principle-item reveal">✓ <span data-i18n="principles.p5">Take responsibility</span></div>
+        <div class="principle-item reveal">✓ <span data-i18n="principles.p6">Keep improving</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section section-alt" id="contact">
+    <div class="container">
+      <p class="eyebrow" data-i18n="contact.eyebrow">GET IN TOUCH</p>
+      <h2 class="section-title" data-i18n="contact.title">Let's Build Something Meaningful Together.</h2>
+      <p class="section-subtitle" data-i18n="contact.desc">Are you looking for someone who is willing to learn, adapt, and contribute? Let's connect.</p>
+
+      <div class="contact-grid">
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-group">
+            <label for="fullName" data-i18n="contact.form.name">Full Name</label>
+            <input type="text" id="fullName" name="fullName" required>
+            <span class="form-error" id="err-fullName"></span>
+          </div>
+          <div class="form-group">
+            <label for="email" data-i18n="contact.form.email">Email</label>
+            <input type="email" id="email" name="email" required>
+            <span class="form-error" id="err-email"></span>
+          </div>
+          <div class="form-group">
+            <label for="company" data-i18n="contact.form.company">Company</label>
+            <input type="text" id="company" name="company">
+          </div>
+          <div class="form-group">
+            <label for="subject" data-i18n="contact.form.subject">Subject</label>
+            <input type="text" id="subject" name="subject" required>
+            <span class="form-error" id="err-subject"></span>
+          </div>
+          <div class="form-group">
+            <label for="message" data-i18n="contact.form.message">Message</label>
+            <textarea id="message" name="message" rows="5" required></textarea>
+            <span class="form-error" id="err-message"></span>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full" data-i18n="contact.form.send">Send Message</button>
+          <p class="form-success" id="formSuccess" data-i18n="contact.form.success">Thank you! Your message has been noted.</p>
+        </form>
+
+        <div class="contact-info">
+          <a href="mailto:your-email@example.com" class="contact-item">
+            <span>📧</span>
+            <div><strong data-i18n="contact.info.email">Email</strong><p>your-email@example.com</p></div>
+          </a>
+          <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" class="contact-item">
+            <span>💼</span>
+            <div><strong data-i18n="contact.info.linkedin">LinkedIn</strong><p>linkedin.com/in/yourusername</p></div>
+          </a>
+          <a href="https://github.com/yourusername" target="_blank" rel="noopener" class="contact-item">
+            <span>💻</span>
+            <div><strong data-i18n="contact.info.github">GitHub</strong><p>github.com/yourusername</p></div>
+          </a>
+          <a href="https://wa.me/000000000000" target="_blank" rel="noopener" class="contact-item">
+            <span>📱</span>
+            <div><strong data-i18n="contact.info.whatsapp">WhatsApp</strong><p>+00 000-000-000</p></div>
+          </a>
+          <div class="contact-item">
+            <span>🌍</span>
+            <div><strong data-i18n="contact.info.location">Location</strong><p data-i18n="contact.info.locationDesc">Open to International Opportunities</p></div>
+          </div>
+
+          <div class="download-cv-box">
+            <h3 data-i18n="cv.title">Download My CV</h3>
+            <p data-i18n="cv.text">Want to know more about my experience and skills?</p>
+            <a href="assets/Amisah-CV.pdf" class="btn btn-primary" download data-i18n="cv.button">Download CV ↓</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container footer-grid">
+    <div>
+      <p class="footer-brand">AMI Web Studio</p>
+      <p class="footer-tagline" data-i18n="footer.tagline">Creating digital experiences with creativity, technology, and purpose.</p>
+      <div class="footer-social">
+        <a href="https://github.com/yourusername" target="_blank" rel="noopener" aria-label="GitHub">🐙</a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank" rel="noopener" aria-label="LinkedIn">💼</a>
+        <a href="https://wa.me/000000000000" target="_blank" rel="noopener" aria-label="WhatsApp">📱</a>
+        <a href="mailto:your-email@example.com" aria-label="Email">📧</a>
+      </div>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#home" data-i18n="nav.home">Home</a>
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#projects" data-i18n="nav.projects">Projects</a>
+      <a href="#experience" data-i18n="nav.experience">Experience</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+  </div>
+  <p class="footer-copy">© 2026 AMI Web Studio. All Rights Reserved.</p>
+</footer>
+
+<!-- ============ STICKY MOBILE CTA ============ -->
+<a href="#contact" class="sticky-cta" data-i18n="nav.cta">Let's Talk</a>
+
+<!-- ============ BACK TO TOP ============ -->
+<button class="back-to-top" id="backToTop" aria-label="Back to top">↑</button>
+
+<!-- ============ MUSIC CONTROL ============ -->
+<button class="music-toggle" id="musicToggle" aria-label="Toggle background music">
+  <span id="musicIcon">🎵</span> <span id="musicLabel" data-i18n="music.label">Music</span>
+</button>
+<audio id="bgMusic" src="assets/music.mp3" loop preload="none"></audio>
+
+<!-- ============ PROJECT CASE STUDY MODAL ============ -->
+<div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <div class="modal-box">
+    <button class="modal-close" id="closeProjectModal" aria-label="Close">&times;</button>
+    <div id="projectModalContent"><!-- injected by script.js --></div>
+  </div>
+</div>
+
+<!-- ============ IMAGE MODAL ============ -->
+<div class="image-modal-overlay" id="imageModal" role="dialog" aria-modal="true" aria-hidden="true">
+  <button class="modal-close" id="closeImageModal" aria-label="Close">&times;</button>
+  <img src="" alt="" id="imageModalImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
